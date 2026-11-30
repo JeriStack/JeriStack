@@ -110,10 +110,4 @@ I'm **Jeril Mark Estinsu**, a Full Stack Developer passionate about building mod
 
 **Less talk, more commits.**
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:8B0000,100:0D0000&height=150&section=footer&animation=fadeIn"
-  width="100%"
-  alt="Neon Red Footer"
-/>
-
 </div>
