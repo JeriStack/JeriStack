@@ -70,8 +70,6 @@
           width="320"
           alt="Hand Coding Illustration"
         />
-        <br>
-        <sub><a href="https://storyset.com/work">Work illustrations by Storyset</a></sub>
       </td>
     </tr>
   </table>
