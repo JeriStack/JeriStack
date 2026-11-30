@@ -4,7 +4,7 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0000,50:8B0000,100:FF1744&height=250&section=header&text=Jeril%20Mark%20Estinsu&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Mobile%20Application%20%7C%20Web%20Application%20%7C%20Vibe%20Coding&descSize=16&descAlignY=60&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0000,50:8B0000,100:FF1744&height=200&section=header&text=Jeril%20Mark%20Estinsu&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Mobile%20Application%20%7C%20Web%20Application%20%7C%20Vibe%20Coding&descSize=16&descAlignY=60&animation=fadeIn"
     width="100%"
     alt="Jeril Mark Estinsu - Developer Profile Header"
   />
@@ -134,7 +134,7 @@
   **Less talk, more commits.**
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:8B0000,100:0D0000&height=150&section=footer&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:8B0000,100:0D0000&height=50&section=footer&animation=fadeIn"
     width="100%"
     alt="Neon Red Profile Footer"
   />
