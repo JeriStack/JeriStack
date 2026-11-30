@@ -1,16 +1,112 @@
-## Hi there 👋
 
-<!--
-**JeriStack/JeriStack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ================= HEADER ================= -->
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:075985,100:0284C7&height=220&section=header&text=Jeril%20Mark%20Estinsu&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Web%20Applications%20%7C%20API%20Development&descSize=15&descAlignY=58" width="100%" />
+
+### Building clean interfaces, scalable systems, and practical software solutions.
+
+[![Website](https://img.shields.io/badge/Website-Visit-0EA5E9?style=flat&logo=googlechrome&logoColor=white)](https://jeril-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-JeriStack-181717?style=flat&logo=github)](https://github.com/JeriStack)
+
+</div>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## 👨‍💻 About Me
+
+I'm **Jeril Mark Estinsu**, a Full Stack Developer passionate about building modern web applications, mobile solutions, REST APIs, and database-driven systems.
+
+- 🎓 BS Information Technology Student
+- 💻 Full Stack Developer
+- 🚀 Interested in Web & Mobile Development
+- 🧠 Exploring AI Integration and System Architecture
+- 🛠️ Focused on clean code, maintainability, and scalable solutions
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## 🧰 Tech Stack
+
+<!-- Add your technology badges here -->
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+**Frameworks & Platforms**
+
+![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+**Databases & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+---
+
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=JeriStack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeriStack&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION STREAK ================= -->
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=JeriStack&theme=tokyonight&hide_border=true" width="80%" />
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JeriStack&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+### Thanks for visiting my profile! 🚀
+
+**Less talk, more commits.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,100:0D1117&height=100&section=footer" width="100%" />
+
+</div>
