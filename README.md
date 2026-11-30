@@ -93,9 +93,11 @@ I'm **Jeril Mark Estinsu**, a Full Stack Developer passionate about building mod
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JeriStack&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&theme=tokyo-night&hide_border=true&area=true"
+  width="100%"
+  alt="JeriStack GitHub Contribution Activity Graph"
+/>>
 
 ---
 
