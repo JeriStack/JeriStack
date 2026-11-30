@@ -19,13 +19,25 @@
 
 ## 👨‍💻 About Me
 
-I'm **Jeril Mark Estinsu**, a Full Stack Developer passionate about building modern web applications, mobile solutions, REST APIs, and database-driven systems.
+<p align="justify">
 
-- 🎓 BS Information Technology Student
-- 💻 Full Stack Developer
-- 🚀 Interested in Web & Mobile Development
-- 🧠 Exploring AI Integration and System Architecture
-- 🛠️ Focused on clean code, maintainability, and scalable solutions
+I'm **Jeril Mark Estinsu**, an Information Technology student and aspiring Full Stack Developer passionate about technology, software development, and turning ideas into functional digital solutions. I'm continuously learning, exploring new technologies, and building projects to strengthen my development skills.
+
+</p>
+
+<details>
+<summary><strong>🚀 More About Me</strong></summary>
+
+<br>
+
+- 🎓 Currently pursuing a Bachelor of Science in Information Technology
+- 💻 Aspiring Full Stack Developer
+- 🌐 Learning and exploring Web & Mobile Application Development
+- 🧠 Exploring AI Integration, API Development, Automation, and System Architecture
+- 🛠️ Building projects to gain hands-on development experience
+- 🚀 Always curious, continuously learning, and improving through code
+
+</details>
 
 ---
 
