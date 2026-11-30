@@ -53,7 +53,14 @@ I'm <strong>Jeril Mark Estinsu</strong>, an Information Technology student and a
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
-## 📊 GitHub Analytics
+<details>
+<summary>
+<div align="center">
+<strong>📊 GitHub Analytics</strong>
+</div>
+</summary>
+
+<br>
 
 <div align="center">
 
@@ -67,7 +74,14 @@ I'm <strong>Jeril Mark Estinsu</strong>, an Information Technology student and a
 
 <!-- ================= CONTRIBUTION STREAK ================= -->
 
-## 🔥 Contribution Streaks
+<details>
+<summary>
+<div align="center">
+<strong>🔥 Contribution Streaks</strong>
+</div>
+</summary>
+
+<br>
 
 <div align="center">
 
@@ -79,7 +93,14 @@ I'm <strong>Jeril Mark Estinsu</strong>, an Information Technology student and a
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
-## 📈 Contribution Activities
+<details>
+<summary>
+<div align="center">
+<strong>📈 Contribution Activities</strong>
+</div>
+</summary>
+
+<br>
 
 <div align="center">
 
