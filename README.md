@@ -18,7 +18,11 @@
 <!-- ================= ABOUT ME ================= -->
 
 <details>
-<summary><h2>👨‍💻 About Me</h2></summary>
+<summary>
+<div align="center">
+<strong>👨‍💻 About Me</strong>
+</div>
+</summary>
 
 <br>
 
