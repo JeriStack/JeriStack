@@ -9,7 +9,14 @@
     alt="Jeril Mark Estinsu - Developer Profile Header"
   />
 
-  ### Engineering modern applications. Building scalable solutions. Creating impact.
+  <br>
+
+  <img
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&pause=1500&color=FF526B&center=true&vCenter=true&width=900&height=40&duration=4000&repeat=true&lines=Engineering+modern+applications.+Building+scalable+solutions.+Creating+impact."
+    alt="Engineering modern applications. Building scalable solutions. Creating impact."
+  />
+
+  <br><br>
 
   [![Website](https://img.shields.io/badge/Website-Visit-0EA5E9?style=flat&logo=googlechrome&logoColor=white)](https://jeril-portfolio.vercel.app/)
   [![GitHub](https://img.shields.io/badge/GitHub-JeriStack-181717?style=flat&logo=github)](https://github.com/JeriStack)
@@ -125,6 +132,36 @@
 
 ---
 
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+<div align="center">
+
+  <strong>🐍 Contribution Snake</strong>
+
+  <br><br>
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/output/github-contribution-grid-snake-dark.svg"
+    />
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/output/github-contribution-grid-snake.svg"
+    />
+
+    <img
+      src="https://raw.githubusercontent.com/JeriStack/JeriStack/output/github-contribution-grid-snake.svg"
+      width="100%"
+      alt="JeriStack GitHub Contribution Snake Animation"
+    />
+  </picture>
+
+</div>
+
+---
+
 <!-- ================= FOOTER ================= -->
 
 <div align="center">
@@ -132,6 +169,8 @@
   ### Thanks for visiting my profile! 🚀
 
   **Less talk, more commits.**
+
+  <br>
 
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:8B0000,100:0D0000&height=100&section=footer&animation=fadeIn"
