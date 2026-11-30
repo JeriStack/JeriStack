@@ -62,15 +62,28 @@
 
   <br><br>
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=JeriStack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&align_title=center"
-    height="180"
-  />
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeriStack&layout=compact&theme=tokyonight&hide_border=true&align_title=center"
-    height="180"
-  />
+  <table>
+    <tr>
+      <td align="center">
+        <strong>Jeril Mark Estinsu's GitHub Stats</strong>
+        <br><br>
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=JeriStack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_title=true"
+          height="180"
+          alt="JeriStack GitHub Statistics"
+        />
+      </td>
+      <td align="center">
+        <strong>Most Used Languages</strong>
+        <br><br>
+        <img
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeriStack&layout=compact&theme=tokyonight&hide_border=true&hide_title=true"
+          height="180"
+          alt="JeriStack Most Used Languages"
+        />
+      </td>
+    </tr>
+  </table>
 
 </div>
 
