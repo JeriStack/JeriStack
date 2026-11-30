@@ -77,7 +77,7 @@ I'm **Jeril Mark Estinsu**, a Full Stack Developer passionate about building mod
 
 <!-- ================= CONTRIBUTION STREAK ================= -->
 
-## 🔥 Contribution Streak
+## 🔥 Contribution Streaks
 
 <div align="center">
 
@@ -89,7 +89,7 @@ I'm **Jeril Mark Estinsu**, a Full Stack Developer passionate about building mod
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
-## 📈 Contribution Activity
+## 📈 Contribution Activities
 
 <div align="center">
 
