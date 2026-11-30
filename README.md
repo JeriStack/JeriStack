@@ -6,7 +6,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0000,50:8B0000,100:FF1744&height=250&section=header&text=Jeril%20Mark%20Estinsu&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Web%20Applications%20%7C%20API%20Development&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
 
 
-### Building clean interfaces, scalable systems, and practical software solutions.
+### Engineering modern applications. Building scalable solutions. Creating impact.
+
 
 [![Website](https://img.shields.io/badge/Website-Visit-0EA5E9?style=flat&logo=googlechrome&logoColor=white)](https://jeril-portfolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-JeriStack-181717?style=flat&logo=github)](https://github.com/JeriStack)
