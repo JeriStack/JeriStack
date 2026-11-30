@@ -1,4 +1,3 @@
-
 name: Generate Contribution Snake
 
 on:
@@ -22,22 +21,30 @@ concurrency:
 
 jobs:
   generate:
+    name: Generate and publish snake SVGs
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
-      - name: Generate contribution snake
+      - name: Generate contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: JeriStack
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23FF1744&color_dots=%230D0000,%23451B23,%238B263A,%23C93650,%23FF7188
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FF1744&color_dots=%230D0000,%23451B23,%238B263A,%23C93650,%23FF7188
+            dist/github-contribution-grid-snake.svg?color_snake=%23FF1744&color_dots=%23EBEDF0,%23FFC2CE,%23FF7A93,%23E02447,%238B0000
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FF1744&color_dots=%23161B22,%23451B23,%238B263A,%23C93650,%23FF7188
+
+      - name: Verify generated SVG files
+        run: |
+          test -s dist/github-contribution-grid-snake.svg
+          test -s dist/github-contribution-grid-snake-dark.svg
 
       - name: Publish generated SVG files
         uses: peaceiris/actions-gh-pages@v4
+        if: success()
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: output
           publish_dir: ./dist
+          force_orphan: true
           commit_message: "chore: update contribution snake"
