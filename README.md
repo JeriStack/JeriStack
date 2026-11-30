@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:075985,100:0284C7&height=220&section=header&text=Jeril%20Mark%20Estinsu&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Web%20Applications%20%7C%20API%20Development&descSize=15&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0000,30:450000,60:B30021,100:FF1744&height=250&section=header&text=Jeril%20Mark%20Estinsu&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Web%20Applications%20%7C%20API%20Development&descSize=16&descAlignY=60&animation=twinkling" width="100%" />
 
 ### Building clean interfaces, scalable systems, and practical software solutions.
 
