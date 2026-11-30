@@ -63,15 +63,13 @@
   <br><br>
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=JeriStack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=JeriStack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&align_title=center"
     height="180"
-    alt="JeriStack GitHub Statistics"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeriStack&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeriStack&layout=compact&theme=tokyonight&hide_border=true&align_title=center"
     height="180"
-    alt="JeriStack Top Programming Languages"
   />
 
 </div>
