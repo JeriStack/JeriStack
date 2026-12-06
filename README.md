@@ -31,11 +31,7 @@
 <!-- ================= ABOUT ME ================= -->
 
 <details>
-  <summary>
-    <div align="center">
-      <strong>👨‍💻 About Me</strong>
-    </div>
-  </summary>
+  <summary><strong>👨‍💻 About Me</strong></summary>
 
   <br>
 
@@ -43,7 +39,8 @@
     I'm <strong>Jeril Mark Estinsu</strong>, an Information Technology student and aspiring Full Stack Developer with a strong interest in software development and emerging technologies. I'm passionate about turning ideas into practical digital solutions while continuously learning, experimenting with new tools, and improving my technical skills through hands-on projects.
   </p>
 
-  ### 🎯 My Journey
+  <details>
+    <summary><strong>🎯 My Journey</strong></summary>
 
   - 🎓 Currently pursuing a Bachelor of Science in Information Technology
   - 💻 Aspiring to become a Full Stack Developer
@@ -52,13 +49,18 @@
   - 🛠️ Developing projects to gain practical experience and strengthen my skills
   - 🚀 Committed to continuous learning, problem-solving, and growing as a developer
 
-  ### 💡 What I'm Interested In
+  </details>
+
+  <details>
+    <summary><strong>💡 What I'm Interested In</strong></summary>
 
   - Building modern and responsive applications
   - Designing and managing databases
   - Developing RESTful APIs and backend systems
   - Exploring AI-powered applications and automation
   - Learning software architecture and development best practices
+
+  </details>
 
 </details>
 
