@@ -23,6 +23,7 @@
   [![Gmail](https://img.shields.io/badge/Gmail-jerilpalin%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jerilpalin@gmail.com)
   [![Facebook](https://img.shields.io/badge/Facebook-Jeril%20Mark%20Estenzo-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/jerilmark.estenzo.3)
   [![Instagram](https://img.shields.io/badge/Instagram-%40jrl.estenzo-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/jrl.estenzo?fqnt=MWl6MHlweGVjZnVxdA==)
+  ![Profile Views](https://komarev.com/ghpvc/?username=JeriStack&label=Profile%20Views&color=FF1744&style=flat)
 
 </div>
 
