@@ -4,9 +4,9 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0000,50:8B0000,100:FF1744&height=200&section=header&text=Jeril%20Mark%20Estinsu&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Mobile%20Application%20%7C%20Web%20Application%20%7C%20Vibe%20Coding&descSize=16&descAlignY=60&animation=fadeIn"
+    src="./assets/header-banner.svg"
     width="100%"
-    alt="Jeril Mark Estinsu - Developer Profile Header"
+    alt="Hi! I am Jeril - Robot Style Profile Header"
   />
 
   <br>
@@ -202,16 +202,10 @@
 
 <div align="center">
 
-  ### Thanks for visiting my profile! 🚀
-
-  **Less talk, more commits.**
-
-  <br>
-
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:8B0000,100:0D0000&height=100&section=footer&animation=fadeIn"
+    src="./assets/footer-banner.svg"
     width="100%"
-    alt="Neon Red Profile Footer"
+    alt="Thanks for visiting my profile! Less talk, more commits."
   />
 
 </div>
