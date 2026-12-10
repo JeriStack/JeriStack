@@ -200,7 +200,7 @@
 
     <!-- Main Greeting -->
     <text x="274" y="128" class="mono" font-size="44" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">
-      Hi! I am <tspan fill="#FF1744" filter="url(#neonGlow)">Jeril</tspan> 👋
+      Hi! I am <tspan fill="#FF1744" filter="url(#neonGlow)">Jeril</tspan>
     </text>
 
     <!-- Subtitle -->
