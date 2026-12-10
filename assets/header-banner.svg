@@ -199,14 +199,10 @@
     </g>
 
     <!-- Main Greeting -->
-    <text x="274" y="128" class="mono" font-size="44" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">
-      Hi! I am <tspan fill="#FF1744" filter="url(#neonGlow)">Jeril</tspan>
-    </text>
+    <text x="274" y="128" textLength="380" lengthAdjust="spacing" class="mono" font-size="44" font-weight="700" fill="#FFFFFF">Hi! I am <tspan fill="#FF1744" filter="url(#neonGlow)">Jeril</tspan></text>
 
     <!-- Subtitle -->
-    <text x="276" y="162" class="mono" font-size="14.5" font-weight="500" fill="#C9D1D9" letter-spacing="1.8">
-      MOBILE APP <tspan fill="#FF1744">•</tspan> WEB APP <tspan fill="#FF1744">•</tspan> VIBE CODING
-    </text>
+    <text x="274" y="162" textLength="380" lengthAdjust="spacing" class="mono" font-size="15" font-weight="500" fill="#C9D1D9">MOBILE APP <tspan fill="#FF1744">•</tspan> WEB APP <tspan fill="#FF1744">•</tspan> VIBE CODING</text>
 
     <!-- Bottom Right Telemetry Label -->
     <text x="954" y="198" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E" letter-spacing="1.2">
