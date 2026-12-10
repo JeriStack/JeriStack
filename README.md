@@ -77,7 +77,7 @@
     <tr>
       <td align="center">
         <strong>Jeril Mark Estinsu's GitHub Stats</strong>
-        <br><br>
+        <br>
         <picture>
           <source
             media="(prefers-color-scheme: dark)"
@@ -89,14 +89,14 @@
           />
           <img
             src="https://github-stats-extended.vercel.app/api?username=JeriStack&show_icons=true&count_private=true&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&icon_color=FF526B&text_color=E6EDF3&ring_color=FF1744"
-            height="165"
+            height="145"
             alt="JeriStack GitHub Statistics"
           />
         </picture>
       </td>
       <td align="center">
         <strong>Most Used Languages</strong>
-        <br><br>
+        <br>
         <picture>
           <source
             media="(prefers-color-scheme: dark)"
@@ -108,7 +108,7 @@
           />
           <img
             src="https://github-stats-extended.vercel.app/api/top-langs/?username=JeriStack&layout=compact&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3"
-            height="165"
+            height="145"
             alt="JeriStack Most Used Languages"
           />
         </picture>
@@ -137,7 +137,7 @@
     />
     <img
       src="https://streak-stats.demolab.com?user=JeriStack&hide_border=true&background=0D1117&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
-      width="65%"
+      width="52%"
       alt="JeriStack GitHub Contribution Streak"
     />
   </picture>
@@ -163,7 +163,7 @@
     />
     <img
       src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
-      width="90%"
+      width="78%"
       alt="JeriStack GitHub Contribution Activity Graph"
     />
   </picture>
@@ -189,7 +189,7 @@
     />
     <img
       src="https://raw.githubusercontent.com/JeriStack/JeriStack/output/github-contribution-grid-snake.svg"
-      width="90%"
+      width="78%"
       alt="JeriStack GitHub Contribution Snake Animation"
     />
   </picture>
