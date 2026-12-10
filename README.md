@@ -71,9 +71,7 @@
 
 <div align="center">
 
-  <strong>📊 GitHub Analytics</strong>
-
-  <br><br>
+  <h3>📊 GitHub Analytics</h3>
 
   <table>
     <tr>
@@ -91,7 +89,7 @@
           />
           <img
             src="https://github-stats-extended.vercel.app/api?username=JeriStack&show_icons=true&count_private=true&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&icon_color=FF526B&text_color=E6EDF3&ring_color=FF1744"
-            height="180"
+            height="165"
             alt="JeriStack GitHub Statistics"
           />
         </picture>
@@ -110,7 +108,7 @@
           />
           <img
             src="https://github-stats-extended.vercel.app/api/top-langs/?username=JeriStack&layout=compact&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3"
-            height="180"
+            height="165"
             alt="JeriStack Most Used Languages"
           />
         </picture>
@@ -126,9 +124,7 @@
 
 <div align="center">
 
-  <strong>🔥 Contribution Streaks</strong>
-
-  <br><br>
+  <h3>🔥 Contribution Streaks</h3>
 
   <picture>
     <source
@@ -141,7 +137,7 @@
     />
     <img
       src="https://streak-stats.demolab.com?user=JeriStack&hide_border=true&background=0D1117&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
-      width="80%"
+      width="65%"
       alt="JeriStack GitHub Contribution Streak"
     />
   </picture>
@@ -154,9 +150,7 @@
 
 <div align="center">
 
-  <strong>📈 Contribution Activities</strong>
-
-  <br><br>
+  <h3>📈 Contribution Activities</h3>
 
   <picture>
     <source
@@ -169,7 +163,7 @@
     />
     <img
       src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
-      width="100%"
+      width="90%"
       alt="JeriStack GitHub Contribution Activity Graph"
     />
   </picture>
@@ -182,9 +176,7 @@
 
 <div align="center">
 
-  <strong>🐍 Contribution Snake</strong>
-
-  <br><br>
+  <h3>🐍 Contribution Snake</h3>
 
   <picture>
     <source
@@ -197,7 +189,7 @@
     />
     <img
       src="https://raw.githubusercontent.com/JeriStack/JeriStack/output/github-contribution-grid-snake.svg"
-      width="100%"
+      width="90%"
       alt="JeriStack GitHub Contribution Snake Animation"
     />
   </picture>
