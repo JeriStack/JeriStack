@@ -81,6 +81,7 @@
         <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
         <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=4B8BBE" alt="Python" />
+        <img src="https://img.shields.io/badge/Java-161B22?style=flat&logo=openjdk&logoColor=F89820" alt="Java" />
         <img src="https://img.shields.io/badge/Dart-161B22?style=flat&logo=dart&logoColor=29B6F6" alt="Dart" />
         <img src="https://img.shields.io/badge/HTML5-161B22?style=flat&logo=html5&logoColor=E34F26" alt="HTML5" />
         <img src="https://img.shields.io/badge/CSS3-161B22?style=flat&logo=css&logoColor=38BDF8" alt="CSS3" />
@@ -88,15 +89,18 @@
       </td>
     </tr>
     <tr>
-      <td align="left"><strong>Frontend &amp; Mobile</strong></td>
+      <td align="left"><strong>Frontend, UI &amp; Mobile</strong></td>
       <td align="left">
         <img src="https://img.shields.io/badge/React-161B22?style=flat&logo=react&logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/Vue.js-161B22?style=flat&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
         <img src="https://img.shields.io/badge/Astro-161B22?style=flat&logo=astro&logoColor=FF5D01" alt="Astro" />
         <img src="https://img.shields.io/badge/Flutter-161B22?style=flat&logo=flutter&logoColor=42A5F5" alt="Flutter" />
         <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Bootstrap-161B22?style=flat&logo=bootstrap&logoColor=8B5CF6" alt="Bootstrap" />
         <img src="https://img.shields.io/badge/Vite-161B22?style=flat&logo=vite&logoColor=A78BFA" alt="Vite" />
         <img src="https://img.shields.io/badge/Inertia.js-161B22?style=flat&logo=inertia&logoColor=9553E9" alt="Inertia.js" />
+        <img src="https://img.shields.io/badge/Figma-161B22?style=flat&logo=figma&logoColor=F24E1E" alt="Figma" />
+        <img src="https://img.shields.io/badge/Impeccable-161B22?style=flat" alt="Impeccable" />
       </td>
     </tr>
     <tr>
@@ -106,19 +110,27 @@
         <img src="https://img.shields.io/badge/Node.js-161B22?style=flat&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
         <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat&logo=fastapi&logoColor=00BFA5" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Socket.IO-161B22?style=flat&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO" />
+        <img src="https://img.shields.io/badge/WebSocket-161B22?style=flat" alt="WebSocket" />
         <img src="https://img.shields.io/badge/OpenAPI-161B22?style=flat&logo=openapiinitiative&logoColor=6BA539" alt="OpenAPI" />
+        <img src="https://img.shields.io/badge/Swagger%20UI-161B22?style=flat&logo=swagger&logoColor=85EA2D" alt="Swagger UI" />
+        <img src="https://img.shields.io/badge/PHPMailer-161B22?style=flat" alt="PHPMailer" />
+        <img src="https://img.shields.io/badge/Mailpit-161B22?style=flat" alt="Mailpit" />
+        <img src="https://img.shields.io/badge/Brevo-161B22?style=flat&logo=brevo&logoColor=10B981" alt="Brevo" />
+        <img src="https://img.shields.io/badge/Cron%20Job-161B22?style=flat" alt="Cron Job" />
         <img src="https://img.shields.io/badge/Composer-161B22?style=flat&logo=composer&logoColor=C48A5A" alt="Composer" />
       </td>
     </tr>
     <tr>
-      <td align="left"><strong>Databases</strong></td>
+      <td align="left"><strong>Databases &amp; BaaS</strong></td>
       <td align="left">
         <img src="https://img.shields.io/badge/MySQL-161B22?style=flat&logo=mysql&logoColor=5CA4D6" alt="MySQL" />
         <img src="https://img.shields.io/badge/SQLite-161B22?style=flat&logo=sqlite&logoColor=4DA6FF" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Supabase-161B22?style=flat&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+        <img src="https://img.shields.io/badge/Aiven-161B22?style=flat" alt="Aiven" />
       </td>
     </tr>
     <tr>
-      <td align="left"><strong>DevOps &amp; Cloud</strong></td>
+      <td align="left"><strong>DevOps, Cloud &amp; Networking</strong></td>
       <td align="left">
         <img src="https://img.shields.io/badge/Docker-161B22?style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
         <img src="https://img.shields.io/badge/Nginx-161B22?style=flat&logo=nginx&logoColor=00C853" alt="Nginx" />
@@ -129,10 +141,11 @@
         <img src="https://img.shields.io/badge/Grafana-161B22?style=flat&logo=grafana&logoColor=F46800" alt="Grafana" />
         <img src="https://img.shields.io/badge/Vercel-161B22?style=flat&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
         <img src="https://img.shields.io/badge/Render-161B22?style=flat&logo=render&logoColor=46E3B7" alt="Render" />
+        <img src="https://img.shields.io/badge/Cisco-161B22?style=flat&logo=cisco&logoColor=38BDF8" alt="Cisco" />
       </td>
     </tr>
     <tr>
-      <td align="left"><strong>Testing &amp; Tools</strong></td>
+      <td align="left"><strong>Testing &amp; Code Quality</strong></td>
       <td align="left">
         <img src="https://img.shields.io/badge/PHPUnit-161B22?style=flat" alt="PHPUnit" />
         <img src="https://img.shields.io/badge/Pest-161B22?style=flat" alt="Pest" />
@@ -141,7 +154,28 @@
         <img src="https://img.shields.io/badge/Selenium-161B22?style=flat&logo=selenium&logoColor=43B02A" alt="Selenium" />
         <img src="https://img.shields.io/badge/Pytest-161B22?style=flat&logo=pytest&logoColor=0A9EDC" alt="Pytest" />
         <img src="https://img.shields.io/badge/PHPStan-161B22?style=flat" alt="PHPStan" />
+        <img src="https://img.shields.io/badge/ESLint-161B22?style=flat&logo=eslint&logoColor=818CF8" alt="ESLint" />
         <img src="https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=F05032" alt="Git" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>AI Tools</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/ChatGPT-161B22?style=flat" alt="ChatGPT" />
+        <img src="https://img.shields.io/badge/Gemini-161B22?style=flat&logo=googlegemini&logoColor=8AB4F8" alt="Gemini" />
+        <img src="https://img.shields.io/badge/GitHub%20Copilot-161B22?style=flat&logo=githubcopilot&logoColor=FFFFFF" alt="GitHub Copilot" />
+        <img src="https://img.shields.io/badge/Claude-161B22?style=flat&logo=claude&logoColor=D97757" alt="Claude" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>OS &amp; IDEs</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/Windows-161B22?style=flat" alt="Windows" />
+        <img src="https://img.shields.io/badge/Visual%20Studio%20Code-161B22?style=flat" alt="Visual Studio Code" />
+        <img src="https://img.shields.io/badge/Cursor-161B22?style=flat&logo=cursor&logoColor=FFFFFF" alt="Cursor" />
+        <img src="https://img.shields.io/badge/Kiro-161B22?style=flat" alt="Kiro" />
+        <img src="https://img.shields.io/badge/Antigravity-161B22?style=flat" alt="Antigravity" />
+        <img src="https://img.shields.io/badge/Apache%20NetBeans-161B22?style=flat&logo=apachenetbeanside&logoColor=60A5FA" alt="Apache NetBeans" />
       </td>
     </tr>
   </table>
