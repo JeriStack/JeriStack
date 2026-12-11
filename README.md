@@ -69,10 +69,12 @@
 
 <!-- ================= TECH STACK ================= -->
 
-<div align="center">
+<details>
+  <summary><strong>🛠️ Tech Stack</strong></summary>
 
-  <h3>🛠️ Tech Stack</h3>
+  <br>
 
+  <div align="center">
   <table>
     <tr>
       <td align="center" valign="middle"><strong>Languages</strong></td>
@@ -177,8 +179,9 @@
       </td>
     </tr>
   </table>
+  </div>
 
-</div>
+</details>
 
 ---
 
