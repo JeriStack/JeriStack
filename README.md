@@ -100,6 +100,7 @@
         <img src="https://img.shields.io/badge/Vite-161B22?style=flat&logo=vite&logoColor=A78BFA" alt="Vite" />
         <img src="https://img.shields.io/badge/Inertia.js-161B22?style=flat&logo=inertia&logoColor=9553E9" alt="Inertia.js" />
         <img src="https://img.shields.io/badge/Figma-161B22?style=flat&logo=figma&logoColor=F24E1E" alt="Figma" />
+        <img src="https://img.shields.io/badge/Canva-161B22?style=flat" alt="Canva" />
         <img src="https://img.shields.io/badge/Impeccable-161B22?style=flat" alt="Impeccable" />
       </td>
     </tr>
@@ -145,6 +146,13 @@
       </td>
     </tr>
     <tr>
+      <td align="left"><strong>Version Control</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=F05032" alt="Git" />
+        <img src="https://img.shields.io/badge/GitHub-161B22?style=flat&logo=github&logoColor=FFFFFF" alt="GitHub" />
+      </td>
+    </tr>
+    <tr>
       <td align="left"><strong>Testing &amp; Code Quality</strong></td>
       <td align="left">
         <img src="https://img.shields.io/badge/PHPUnit-161B22?style=flat" alt="PHPUnit" />
@@ -155,7 +163,12 @@
         <img src="https://img.shields.io/badge/Pytest-161B22?style=flat&logo=pytest&logoColor=0A9EDC" alt="Pytest" />
         <img src="https://img.shields.io/badge/PHPStan-161B22?style=flat" alt="PHPStan" />
         <img src="https://img.shields.io/badge/ESLint-161B22?style=flat&logo=eslint&logoColor=818CF8" alt="ESLint" />
-        <img src="https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=F05032" alt="Git" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Hardware &amp; IoT</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/Arduino-161B22?style=flat&logo=arduino&logoColor=00B5AD" alt="Arduino" />
       </td>
     </tr>
     <tr>
