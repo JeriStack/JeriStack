@@ -67,6 +67,89 @@
 
 ---
 
+<!-- ================= TECH STACK ================= -->
+
+<div align="center">
+
+  <h3>🛠️ Tech Stack</h3>
+
+  <table>
+    <tr>
+      <td align="left"><strong>Languages</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/PHP-161B22?style=flat&logo=php&logoColor=777BB4" alt="PHP" />
+        <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=4B8BBE" alt="Python" />
+        <img src="https://img.shields.io/badge/Dart-161B22?style=flat&logo=dart&logoColor=29B6F6" alt="Dart" />
+        <img src="https://img.shields.io/badge/HTML5-161B22?style=flat&logo=html5&logoColor=E34F26" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-161B22?style=flat&logo=css&logoColor=38BDF8" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Bash-161B22?style=flat&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Frontend &amp; Mobile</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/React-161B22?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vue.js-161B22?style=flat&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+        <img src="https://img.shields.io/badge/Astro-161B22?style=flat&logo=astro&logoColor=FF5D01" alt="Astro" />
+        <img src="https://img.shields.io/badge/Flutter-161B22?style=flat&logo=flutter&logoColor=42A5F5" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Vite-161B22?style=flat&logo=vite&logoColor=A78BFA" alt="Vite" />
+        <img src="https://img.shields.io/badge/Inertia.js-161B22?style=flat&logo=inertia&logoColor=9553E9" alt="Inertia.js" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Backend &amp; APIs</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/Laravel-161B22?style=flat&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+        <img src="https://img.shields.io/badge/Node.js-161B22?style=flat&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+        <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat&logo=fastapi&logoColor=00BFA5" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Socket.IO-161B22?style=flat&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO" />
+        <img src="https://img.shields.io/badge/OpenAPI-161B22?style=flat&logo=openapiinitiative&logoColor=6BA539" alt="OpenAPI" />
+        <img src="https://img.shields.io/badge/Composer-161B22?style=flat&logo=composer&logoColor=C48A5A" alt="Composer" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Databases</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/MySQL-161B22?style=flat&logo=mysql&logoColor=5CA4D6" alt="MySQL" />
+        <img src="https://img.shields.io/badge/SQLite-161B22?style=flat&logo=sqlite&logoColor=4DA6FF" alt="SQLite" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>DevOps &amp; Cloud</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/Docker-161B22?style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
+        <img src="https://img.shields.io/badge/Nginx-161B22?style=flat&logo=nginx&logoColor=00C853" alt="Nginx" />
+        <img src="https://img.shields.io/badge/Apache-161B22?style=flat&logo=apache&logoColor=FF4D4D" alt="Apache" />
+        <img src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/Terraform-161B22?style=flat&logo=terraform&logoColor=9F7AEA" alt="Terraform" />
+        <img src="https://img.shields.io/badge/Prometheus-161B22?style=flat&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
+        <img src="https://img.shields.io/badge/Grafana-161B22?style=flat&logo=grafana&logoColor=F46800" alt="Grafana" />
+        <img src="https://img.shields.io/badge/Vercel-161B22?style=flat&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+        <img src="https://img.shields.io/badge/Render-161B22?style=flat&logo=render&logoColor=46E3B7" alt="Render" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Testing &amp; Tools</strong></td>
+      <td align="left">
+        <img src="https://img.shields.io/badge/PHPUnit-161B22?style=flat" alt="PHPUnit" />
+        <img src="https://img.shields.io/badge/Pest-161B22?style=flat" alt="Pest" />
+        <img src="https://img.shields.io/badge/Playwright-161B22?style=flat" alt="Playwright" />
+        <img src="https://img.shields.io/badge/Vitest-161B22?style=flat&logo=vitest&logoColor=84CC16" alt="Vitest" />
+        <img src="https://img.shields.io/badge/Selenium-161B22?style=flat&logo=selenium&logoColor=43B02A" alt="Selenium" />
+        <img src="https://img.shields.io/badge/Pytest-161B22?style=flat&logo=pytest&logoColor=0A9EDC" alt="Pytest" />
+        <img src="https://img.shields.io/badge/PHPStan-161B22?style=flat" alt="PHPStan" />
+        <img src="https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=F05032" alt="Git" />
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+---
+
 <!-- ================= GITHUB ANALYTICS ================= -->
 
 <div align="center">
