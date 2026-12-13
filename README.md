@@ -175,6 +175,7 @@
         <img src="https://img.shields.io/badge/-Cursor-161B22?style=for-the-badge&labelColor=2D333B&logo=cursor&logoColor=FFFFFF" alt="Cursor" />
         <img src="https://img.shields.io/badge/-Kiro-161B22?style=for-the-badge&labelColor=7C3AED&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDJhOCA4IDAgMCAwLTggOHYxMC41YzAgLjcuOCAxLjEgMS4zLjdsMi41LTIgMi4xIDEuOGMuNC4zIDEgLjMgMS40IDBsMi4xLTEuOCAyLjEgMS44Yy40LjMgMSAuMyAxLjQgMGwyLjUtMmMuNS40IDEuMyAwIDEuMy0uN1YxMGE4IDggMCAwIDAtOC04ek05IDEyYTEuNSAxLjUgMCAxIDEgMC0zIDEuNSAxLjUgMCAwIDEgMCAzem02IDBhMS41IDEuNSAwIDEgMSAwLTMgMS41IDEuNSAwIDAgMSAwIDN6Ii8%2BPC9zdmc%2B" alt="Kiro" />
         <img src="https://img.shields.io/badge/-Antigravity-161B22?style=for-the-badge&labelColor=FF1744&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDIgMy41IDIxaDMuNGwyLjEtNC44aDZsMi4xIDQuOGgzLjRMMTIgMnptLTEuNyAxMS40TDEyIDkuNGwxLjcgNGgtMy40eiIvPjwvc3ZnPg%3D%3D" alt="Antigravity" />
+        <img src="https://img.shields.io/badge/-PhpStorm-161B22?style=for-the-badge&labelColor=B345F1&logo=phpstorm&logoColor=FFFFFF" alt="PhpStorm" />
         <img src="https://img.shields.io/badge/-Apache%20NetBeans-161B22?style=for-the-badge&labelColor=1B6AC6&logo=apachenetbeanside&logoColor=FFFFFF" alt="Apache NetBeans" />
       </td>
     </tr>
