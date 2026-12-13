@@ -149,10 +149,11 @@
       </td>
     </tr>
     <tr>
-      <td align="center" valign="middle"><strong>Testing, Quality &amp; VCS</strong></td>
+      <td align="center" valign="middle"><strong>Testing, Quality &amp; Workflow</strong></td>
       <td align="center">
         <img src="https://img.shields.io/badge/-Git-161B22?style=for-the-badge&labelColor=F05032&logo=git&logoColor=FFFFFF" alt="Git" />
         <img src="https://img.shields.io/badge/-GitHub-161B22?style=for-the-badge&labelColor=2D333B&logo=github&logoColor=FFFFFF" alt="GitHub" />
+        <img src="https://img.shields.io/badge/-Jira-161B22?style=for-the-badge&labelColor=0052CC&logo=jira&logoColor=FFFFFF" alt="Jira" />
         <img src="https://img.shields.io/badge/-PHPUnit-161B22?style=for-the-badge&labelColor=3C9CD7&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDIgMyA2LjV2MTFMMTIgMjJsOS00LjV2LTExTDEyIDJ6bTAgMi4zIDYuNCAzLjJMMTIgMTAuNyA1LjYgNy41IDEyIDQuM3pNNSA5LjRsNiAzdjYuOGwtNi0zVjkuNHptOCA5Ljh2LTYuOGw2LTN2Ni44bC02IDN6Ii8%2BPC9zdmc%2B" alt="PHPUnit" />
         <img src="https://img.shields.io/badge/-Pest-161B22?style=for-the-badge&labelColor=EC4899&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDEwLjVDOS41IDYgNC41IDQuNSAzIDcuNWMtMS4yIDIuNC44IDUgNC4yIDUuMi0yLjYuOC0zLjggMy4yLTIuMiA1IDEuOCAyIDUuMy41IDctMy4yIDEuNyAzLjcgNS4yIDUuMiA3IDMuMiAxLjYtMS44LjQtNC4yLTIuMi01IDMuNC0uMiA1LjQtMi44IDQuMi01LjItMS41LTMtNi41LTEuNS05IDN6Ii8%2BPC9zdmc%2B" alt="Pest" />
         <img src="https://img.shields.io/badge/-Playwright-161B22?style=for-the-badge&labelColor=2EAD33&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgNWMzLTEuNSA3LTEuNSAxMCAwdjdhNSA1IDAgMCAxLTEwIDBWNXptMy4yIDMuMmExIDEgMCAxIDAgMCAyIDEgMSAwIDAgMCAwLTJ6bTMuNiAwYTEgMSAwIDEgMCAwIDIgMSAxIDAgMCAwIDAtMnpNNSAxMi4yYy44IDEuMiAzLjIgMS4yIDQgMEg1ek0xMyA4YzMtMS4yIDYuNS0xLjIgOSAwdjYuNWE0LjUgNC41IDAgMCAxLTkgMFY4em0yLjggM2EuOS45IDAgMSAwIDAgMS44LjkuOSAwIDAgMCAwLTEuOHptMy40IDBhLjkuOSAwIDEgMCAwIDEuOC45LjkgMCAwIDAgMC0xLjh6bS0zLjQgMy41aDMuNGMtLjUuOS0yLjkuOS0zLjQgMHoiLz48L3N2Zz4%3D" alt="Playwright" />
