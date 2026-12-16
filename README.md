@@ -86,6 +86,7 @@
         <img src="https://img.shields.io/badge/-Java-161B22?style=for-the-badge&labelColor=ED8B00&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTUgMTBoMTF2NGE1IDUgMCAwIDEtNSA1aC0xYTUgNSAwIDAgMS01LTV2LTR6bTExIDFoMmEyIDIgMCAwIDEgMCA0aC0ydi0xLjVoMmEuNS41IDAgMCAwIDAtMWgtMlYxMXpNNCAyMC41aDEzdjEuNUg0di0xLjV6bTQuNS0xMmMtLjgtMS4yLjQtMi4zIDEtMy4yLjUtLjguMi0xLjgtLjMtMi4zIDEuNC43IDIuMiAyIDEuNSAzLjMtLjYgMS0xLjMgMS41LS44IDIuMkg4LjV6bTMuNSAwYy0uOC0xLjIuNC0yLjMgMS0zLjIuNS0uOC4yLTEuOC0uMy0yLjMgMS40LjcgMi4yIDIgMS41IDMuMy0uNiAxLTEuMyAxLjUtLjggMi4ySDEyeiIvPjwvc3ZnPg%3D%3D" alt="Java" />
         <img src="https://img.shields.io/badge/-Dart-161B22?style=for-the-badge&labelColor=0175C2&logo=dart&logoColor=FFFFFF" alt="Dart" />
         <img src="https://img.shields.io/badge/-Swift-161B22?style=for-the-badge&labelColor=F05138&logo=swift&logoColor=FFFFFF" alt="Swift" />
+        <img src="https://img.shields.io/badge/-Kotlin-161B22?style=for-the-badge&labelColor=7F52FF&logo=kotlin&logoColor=FFFFFF" alt="Kotlin" />
         <img src="https://img.shields.io/badge/-HTML5-161B22?style=for-the-badge&labelColor=E34F26&logo=html5&logoColor=FFFFFF" alt="HTML5" />
         <img src="https://img.shields.io/badge/-CSS3-161B22?style=for-the-badge&labelColor=1572B6&logo=css&logoColor=FFFFFF" alt="CSS3" />
         <img src="https://img.shields.io/badge/-Bash-161B22?style=for-the-badge&labelColor=2E7D32&logo=gnubash&logoColor=FFFFFF" alt="Bash" />
