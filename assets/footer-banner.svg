@@ -79,7 +79,7 @@
 
     <!-- Main Footer Text -->
     <text x="500" y="48" text-anchor="middle" class="mono" font-size="21" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">
-      🤖 Thanks for visiting my profile! 🚀
+      Thanks for visiting my profile!
     </text>
 
     <!-- Status Subtitle -->
