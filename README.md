@@ -197,6 +197,82 @@
 
 ---
 
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<details>
+  <summary><strong>🚀 Featured Projects</strong></summary>
+
+  <br>
+
+  <div align="center">
+  <table width="100%">
+    <tr>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/JeriStack/HRIS-SYSTEM">🏢 HRIS-SYSTEM (NEXORA HR)</a></strong>
+        <br><br>
+        Enterprise Employee HRIS &amp; Leave Management System built with native PHP 8.5, MySQL 8.0, DDD, and custom Data Structures &amp; Algorithms — featuring 3-role RBAC, Smart OTP MFA, WebSockets, Docker, Terraform, and Prometheus/Grafana monitoring.
+        <br><br>
+        <code>PHP</code> <code>MySQL</code> <code>WebSockets</code> <code>Docker</code> <code>Terraform</code> <code>Grafana</code>
+        <br><br>
+        <a href="https://github.com/JeriStack/HRIS-SYSTEM"><img src="https://img.shields.io/badge/View%20Repository-161B22?style=flat&logo=github&logoColor=FF1744" alt="View HRIS-SYSTEM" /></a>
+      </td>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/JeriStack/ToothCare-Hub">🦷 ToothCare-Hub</a></strong>
+        <br><br>
+        Full-stack Dental Appointment &amp; Clinic Management System featuring role-based scheduling, patient management, native PHP REST API, React frontend, and real-time Socket.IO notifications.
+        <br><br>
+        <code>React</code> <code>TypeScript</code> <code>PHP</code> <code>Socket.IO</code> <code>MySQL</code> <code>Docker</code>
+        <br><br>
+        <a href="https://github.com/JeriStack/ToothCare-Hub"><img src="https://img.shields.io/badge/View%20Repository-161B22?style=flat&logo=github&logoColor=FF1744" alt="View ToothCare-Hub" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/JeriStack/Kampusly">🎓 Kampusly</a></strong>
+        <br><br>
+        Web-based class schedule management and notification platform with automated conflict detection, role-based portals, class announcements, schedule-change requests, and admin record archiving.
+        <br><br>
+        <code>Vue 3</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>PHP</code> <code>MySQL</code> <code>Docker</code>
+        <br><br>
+        <a href="https://github.com/JeriStack/Kampusly"><img src="https://img.shields.io/badge/View%20Repository-161B22?style=flat&logo=github&logoColor=FF1744" alt="View Kampusly" /></a>
+      </td>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/JeriStack/GhostBuster">👻 GhostBuster</a></strong>
+        <br><br>
+        Open-source, offline-first, privacy-focused Flutter mobile app for discreet simulated calls — featuring Stealth Blackout Mode, custom voice recording, realistic audio routing, and English/Tagalog/Cebuano support.
+        <br><br>
+        <code>Flutter</code> <code>Dart</code> <code>Android</code> <code>Kotlin</code> <code>FastAPI</code> <code>Python</code>
+        <br><br>
+        <a href="https://github.com/JeriStack/GhostBuster"><img src="https://img.shields.io/badge/View%20Repository-161B22?style=flat&logo=github&logoColor=FF1744" alt="View GhostBuster" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/JeriStack/Vehicle-Maintenance-Service-Tracking-System">🚗 Vehicle Maintenance Service Tracking System</a></strong>
+        <br><br>
+        Web-based vehicle service booking and maintenance tracking platform with customer/admin dashboards, maintenance logs, automated reminders, reporting, Mailpit testing, and WebSocket notifications.
+        <br><br>
+        <code>PHP</code> <code>JavaScript</code> <code>MySQL</code> <code>WebSockets</code> <code>PHPUnit</code>
+        <br><br>
+        <a href="https://github.com/JeriStack/Vehicle-Maintenance-Service-Tracking-System"><img src="https://img.shields.io/badge/View%20Repository-161B22?style=flat&logo=github&logoColor=FF1744" alt="View Vehicle Maintenance System" /></a>
+      </td>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/JeriStack/native-php-mysql-docker-starter">🐳 Native PHP MySQL Docker Starter</a></strong>
+        <br><br>
+        Framework-free PHP 8.4 + MySQL 8.4 Docker Compose starter template with Nginx, PHP-FPM, phpMyAdmin, and pre-provisioned Prometheus &amp; Grafana observability dashboards.
+        <br><br>
+        <code>PHP</code> <code>MySQL</code> <code>Docker</code> <code>Nginx</code> <code>Prometheus</code> <code>Grafana</code>
+        <br><br>
+        <a href="https://github.com/JeriStack/native-php-mysql-docker-starter"><img src="https://img.shields.io/badge/View%20Repository-161B22?style=flat&logo=github&logoColor=FF1744" alt="View Docker Starter" /></a>
+      </td>
+    </tr>
+  </table>
+  </div>
+
+</details>
+
+---
+
 <!-- ================= GITHUB ANALYTICS ================= -->
 
 <div align="center">
