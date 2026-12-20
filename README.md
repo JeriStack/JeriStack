@@ -347,14 +347,14 @@
         <picture>
           <source
             media="(prefers-color-scheme: dark)"
-            srcset="https://github-stats-extended.vercel.app/api?username=JeriStack&show_icons=true&count_private=true&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&icon_color=FF526B&text_color=E6EDF3&ring_color=FF1744"
+            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
           />
           <source
             media="(prefers-color-scheme: light)"
-            srcset="https://github-stats-extended.vercel.app/api?username=JeriStack&show_icons=true&count_private=true&hide_border=true&hide_title=true&bg_color=FFFFFF&title_color=B71C1C&icon_color=D50000&text_color=24292F&ring_color=D50000"
+            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-light.svg"
           />
           <img
-            src="https://github-stats-extended.vercel.app/api?username=JeriStack&show_icons=true&count_private=true&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&icon_color=FF526B&text_color=E6EDF3&ring_color=FF1744"
+            src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
             height="145"
             alt="JeriStack GitHub Statistics"
           />
@@ -366,14 +366,14 @@
         <picture>
           <source
             media="(prefers-color-scheme: dark)"
-            srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=JeriStack&layout=compact&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3"
+            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
           />
           <source
             media="(prefers-color-scheme: light)"
-            srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=JeriStack&layout=compact&hide_border=true&hide_title=true&bg_color=FFFFFF&title_color=B71C1C&text_color=24292F"
+            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-light.svg"
           />
           <img
-            src="https://github-stats-extended.vercel.app/api/top-langs/?username=JeriStack&layout=compact&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3"
+            src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
             height="145"
             alt="JeriStack Most Used Languages"
           />

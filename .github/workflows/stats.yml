@@ -1,0 +1,85 @@
+name: Generate GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-stats
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate and publish GitHub stats SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Generate GitHub stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&icon_color=FF526B&text_color=E6EDF3&ring_color=FF1744
+          path: dist/github-stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate GitHub stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&hide_border=true&hide_title=true&bg_color=FFFFFF&title_color=B71C1C&icon_color=D50000&text_color=24292F&ring_color=D50000
+          path: dist/github-stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&hide_title=true&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3
+          path: dist/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&hide_title=true&bg_color=FFFFFF&title_color=B71C1C&text_color=24292F
+          path: dist/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Verify generated SVG files
+        run: |
+          test -s dist/github-stats-dark.svg
+          test -s dist/github-stats-light.svg
+          test -s dist/top-langs-dark.svg
+          test -s dist/top-langs-light.svg
+
+      - name: Publish generated SVG files
+        uses: peaceiris/actions-gh-pages@v4
+        if: success()
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: stats-output
+          publish_dir: ./dist
+          force_orphan: true
+          commit_message: "chore: update GitHub stats SVGs"
