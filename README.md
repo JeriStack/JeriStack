@@ -18,7 +18,7 @@
 
   <br><br>
 
-  [![Website](https://img.shields.io/badge/Website-Visit-0EA5E9?style=flat&logo=googlechrome&logoColor=white)](https://jeril-portfolio.vercel.app/)
+  [![Website](https://img.shields.io/badge/Website-Visit-0EA5E9?style=flat&logo=googlechrome&logoColor=white)](https://www.portfolio-jeril.tech/)
   [![GitHub](https://img.shields.io/badge/GitHub-JeriStack-181717?style=flat&logo=github)](https://github.com/JeriStack)
   [![Gmail](https://img.shields.io/badge/Gmail-jerilpalin%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jerilpalin@gmail.com)
   [![Facebook](https://img.shields.io/badge/Facebook-Jeril%20Mark%20Estenzo-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/jerilmark.estenzo.3)
