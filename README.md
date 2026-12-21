@@ -209,9 +209,6 @@
     <tr>
       <td width="50%" valign="top">
         <h3 align="center"><a href="https://github.com/JeriStack/HRIS-SYSTEM">🏢 HRIS-SYSTEM (NEXORA HR)</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/ENTERPRISE%20HRIS-8B0000?style=flat-square" alt="Enterprise HRIS" />
-        </p>
         <p align="justify">
           Enterprise Employee HRIS &amp; Leave Management System built with native PHP 8.5, MySQL 8.0, DDD, and custom Data Structures &amp; Algorithms — featuring 3-role RBAC, Smart OTP MFA, WebSockets, Docker, Terraform, and Prometheus/Grafana observability.
         </p>
@@ -223,14 +220,12 @@
           <img src="https://img.shields.io/badge/-Grafana-161B22?style=flat-square&labelColor=F46800&logo=grafana&logoColor=FFFFFF" alt="Grafana" />
         </p>
         <p align="center">
+          <img src="https://img.shields.io/badge/ENTERPRISE%20HRIS-8B0000?style=for-the-badge" alt="Enterprise HRIS" />
           <a href="https://github.com/JeriStack/HRIS-SYSTEM"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View HRIS-SYSTEM" /></a>
         </p>
       </td>
       <td width="50%" valign="top">
         <h3 align="center"><a href="https://github.com/JeriStack/ToothCare-Hub">🦷 ToothCare-Hub</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/CLINIC%20MANAGEMENT-8B0000?style=flat-square" alt="Clinic Management" />
-        </p>
         <p align="justify">
           Full-stack Dental Appointment &amp; Clinic Management System featuring role-based scheduling, patient management, native PHP REST API, React frontend, Playwright E2E testing, and real-time Socket.IO notifications.
         </p>
@@ -242,6 +237,7 @@
           <img src="https://img.shields.io/badge/-Docker-161B22?style=flat-square&labelColor=2496ED&logo=docker&logoColor=FFFFFF" alt="Docker" />
         </p>
         <p align="center">
+          <img src="https://img.shields.io/badge/CLINIC%20MANAGEMENT-8B0000?style=for-the-badge" alt="Clinic Management" />
           <a href="https://github.com/JeriStack/ToothCare-Hub"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View ToothCare-Hub" /></a>
         </p>
       </td>
@@ -249,9 +245,6 @@
     <tr>
       <td width="50%" valign="top">
         <h3 align="center"><a href="https://github.com/JeriStack/Kampusly">🎓 Kampusly</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/EDTECH%20PLATFORM-8B0000?style=flat-square" alt="EdTech Platform" />
-        </p>
         <p align="justify">
           Web-based class schedule management and notification platform with automated conflict detection, role-based portals, class announcements, schedule-change requests, and administrative record archiving.
         </p>
@@ -263,14 +256,12 @@
           <img src="https://img.shields.io/badge/-MySQL-161B22?style=flat-square&labelColor=4479A1&logo=mysql&logoColor=FFFFFF" alt="MySQL" />
         </p>
         <p align="center">
+          <img src="https://img.shields.io/badge/EDTECH%20PLATFORM-8B0000?style=for-the-badge" alt="EdTech Platform" />
           <a href="https://github.com/JeriStack/Kampusly"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View Kampusly" /></a>
         </p>
       </td>
       <td width="50%" valign="top">
         <h3 align="center"><a href="https://github.com/JeriStack/GhostBuster">👻 GhostBuster</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/MOBILE%20APPLICATION-8B0000?style=flat-square" alt="Mobile Application" />
-        </p>
         <p align="justify">
           Open-source, offline-first, privacy-focused Flutter mobile app for discreet simulated calls — featuring Stealth Blackout Mode, custom voice recording, realistic audio routing, and English, Tagalog, and Cebuano support.
         </p>
@@ -282,6 +273,7 @@
           <img src="https://img.shields.io/badge/-FastAPI-161B22?style=flat-square&labelColor=009688&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" />
         </p>
         <p align="center">
+          <img src="https://img.shields.io/badge/MOBILE%20APPLICATION-8B0000?style=for-the-badge" alt="Mobile Application" />
           <a href="https://github.com/JeriStack/GhostBuster"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View GhostBuster" /></a>
         </p>
       </td>
@@ -289,9 +281,6 @@
     <tr>
       <td width="50%" valign="top">
         <h3 align="center"><a href="https://github.com/JeriStack/Vehicle-Maintenance-Service-Tracking-System">🚗 Vehicle Maintenance Tracker</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/SERVICE%20MANAGEMENT-8B0000?style=flat-square" alt="Service Management" />
-        </p>
         <p align="justify">
           Web-based vehicle service booking and maintenance tracking platform featuring customer and admin dashboards, service history logs, automated reminders, Mailpit email testing, reporting, and WebSocket notifications.
         </p>
@@ -303,14 +292,12 @@
           <img src="https://img.shields.io/badge/-PHPUnit-161B22?style=flat-square&labelColor=3C9CD7&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDIgMyA2LjV2MTFMMTIgMjJsOS00LjV2LTExTDEyIDJ6bTAgMi4zIDYuNCAzLjJMMTIgMTAuNyA1LjYgNy41IDEyIDQuM3pNNSA5LjRsNiAzdjYuOGwtNi0zVjkuNHptOCA5Ljh2LTYuOGw2LTN2Ni44bC02IDN6Ii8%2BPC9zdmc%2B" alt="PHPUnit" />
         </p>
         <p align="center">
+          <img src="https://img.shields.io/badge/SERVICE%20MANAGEMENT-8B0000?style=for-the-badge" alt="Service Management" />
           <a href="https://github.com/JeriStack/Vehicle-Maintenance-Service-Tracking-System"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View Vehicle Maintenance Tracker" /></a>
         </p>
       </td>
       <td width="50%" valign="top">
         <h3 align="center"><a href="https://github.com/JeriStack/native-php-mysql-docker-starter">🐳 Native PHP Docker Starter</a></h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/DEVOPS%20TEMPLATE-8B0000?style=flat-square" alt="DevOps Template" />
-        </p>
         <p align="justify">
           Framework-free PHP 8.4 + MySQL 8.4 Docker Compose starter template pre-configured with Nginx, PHP-FPM, phpMyAdmin, and ready-to-use Prometheus &amp; Grafana observability dashboards for rapid local and production setups.
         </p>
@@ -322,6 +309,7 @@
           <img src="https://img.shields.io/badge/-Grafana-161B22?style=flat-square&labelColor=F46800&logo=grafana&logoColor=FFFFFF" alt="Grafana" />
         </p>
         <p align="center">
+          <img src="https://img.shields.io/badge/DEVOPS%20TEMPLATE-8B0000?style=for-the-badge" alt="DevOps Template" />
           <a href="https://github.com/JeriStack/native-php-mysql-docker-starter"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View Native PHP Docker Starter" /></a>
         </p>
       </td>
