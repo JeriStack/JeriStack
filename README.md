@@ -259,9 +259,9 @@
         </p>
       </td>
       <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/JeriStack/native-php-mysql-docker-starter">🐳 Native PHP Docker Starter</a></h3>
+        <h3 align="center"><a href="https://github.com/JeriStack/lemp-docker-starter">🐳 LEMP Docker Starter</a></h3>
         <p align="justify">
-          Framework-free PHP 8.4 + MySQL 8.4 Docker Compose starter template pre-configured with Nginx, PHP-FPM, phpMyAdmin, and ready-to-use Prometheus &amp; Grafana observability dashboards for rapid local and production setups.
+          Framework-free PHP 8.6 + MySQL 26.10 Docker Compose starter template pre-configured with Nginx, PHP-FPM, phpMyAdmin, and ready-to-use Prometheus &amp; Grafana observability dashboards for rapid local and production setups.
         </p>
         <p align="center">
           <img src="https://img.shields.io/badge/-PHP-161B22?style=flat-square&labelColor=777BB4&logo=php&logoColor=FFFFFF" alt="PHP" />
@@ -272,7 +272,7 @@
         </p>
         <p align="center">
           <img src="https://img.shields.io/badge/DEVOPS%20TEMPLATE-8B0000?style=for-the-badge" alt="DevOps Template" />
-          <a href="https://github.com/JeriStack/native-php-mysql-docker-starter"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View Native PHP Docker Starter" /></a>
+          <a href="https://github.com/JeriStack/lemp-docker-starter"><img src="https://img.shields.io/badge/-View%20Repository-161B22?style=for-the-badge&labelColor=FF1744&logo=github&logoColor=FFFFFF" alt="View LEMP Docker Starter" /></a>
         </p>
       </td>
     </tr>
