@@ -301,7 +301,7 @@
       />
       <img
         src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
-        width="51%"
+        height="160"
         alt="JeriStack GitHub Statistics"
       />
     </picture>
@@ -317,7 +317,7 @@
       />
       <img
         src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
-        width="46%"
+        height="160"
         alt="JeriStack Most Used Languages"
       />
     </picture>
@@ -335,7 +335,7 @@
       />
       <img
         src="https://streak-stats.demolab.com?user=JeriStack&background=0D1117&border=3A1520&border_radius=12&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
-        width="46%"
+        height="140"
         alt="JeriStack GitHub Contribution Streak"
       />
     </picture>
@@ -351,7 +351,7 @@
       />
       <img
         src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&radius=12&custom_title=Contribution%20Activities&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
-        width="51%"
+        height="140"
         alt="JeriStack GitHub Contribution Activity Graph"
       />
     </picture>
