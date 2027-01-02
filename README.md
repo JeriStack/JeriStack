@@ -289,101 +289,73 @@
 
   <h3>📊 GitHub Analytics</h3>
 
-  <table width="100%">
-    <tr>
-      <td align="center" width="56%">
-        <strong>Jeril Mark Estinsu's GitHub Stats</strong>
-        <br>
-        <picture>
-          <source
-            media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
-          />
-          <source
-            media="(prefers-color-scheme: light)"
-            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-light.svg"
-          />
-          <img
-            src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
-            width="100%"
-            alt="JeriStack GitHub Statistics"
-          />
-        </picture>
-      </td>
-      <td align="center" width="44%">
-        <strong>Most Used Languages</strong>
-        <br>
-        <picture>
-          <source
-            media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
-          />
-          <source
-            media="(prefers-color-scheme: light)"
-            srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-light.svg"
-          />
-          <img
-            src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
-            width="100%"
-            alt="JeriStack Most Used Languages"
-          />
-        </picture>
-      </td>
-    </tr>
-  </table>
+  <p>
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-light.svg"
+      />
+      <img
+        src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
+        width="51%"
+        alt="JeriStack GitHub Statistics"
+      />
+    </picture>
+    &nbsp;
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-light.svg"
+      />
+      <img
+        src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
+        width="46%"
+        alt="JeriStack Most Used Languages"
+      />
+    </picture>
+  </p>
 
-</div>
-
----
-
-<!-- ================= CONTRIBUTION STREAKS & ACTIVITIES ================= -->
-
-<div align="center">
-
-  <h3>🔥 Contribution Streaks &amp; Activities</h3>
-
-  <table width="100%">
-    <tr>
-      <td align="center" width="47%">
-        <strong>Contribution Streaks</strong>
-        <br>
-        <picture>
-          <source
-            media="(prefers-color-scheme: dark)"
-            srcset="https://streak-stats.demolab.com?user=JeriStack&hide_border=true&background=0D1117&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
-          />
-          <source
-            media="(prefers-color-scheme: light)"
-            srcset="https://streak-stats.demolab.com?user=JeriStack&hide_border=true&background=FFFFFF&ring=D50000&fire=FF1744&currStreakNum=24292F&sideNums=24292F&currStreakLabel=B71C1C&sideLabels=57606A&dates=6E7781&stroke=D0D7DE"
-          />
-          <img
-            src="https://streak-stats.demolab.com?user=JeriStack&hide_border=true&background=0D1117&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
-            width="100%"
-            alt="JeriStack GitHub Contribution Streak"
-          />
-        </picture>
-      </td>
-      <td align="center" width="53%">
-        <strong>Contribution Activities</strong>
-        <br>
-        <picture>
-          <source
-            media="(prefers-color-scheme: dark)"
-            srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
-          />
-          <source
-            media="(prefers-color-scheme: light)"
-            srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&bg_color=FFFFFF&color=24292F&line=D50000&point=8B0000&area_color=FF526B"
-          />
-          <img
-            src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
-            width="100%"
-            alt="JeriStack GitHub Contribution Activity Graph"
-          />
-        </picture>
-      </td>
-    </tr>
-  </table>
+  <p>
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://streak-stats.demolab.com?user=JeriStack&background=0D1117&border=3A1520&border_radius=12&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://streak-stats.demolab.com?user=JeriStack&background=FFFFFF&border=E5E7EB&border_radius=12&ring=D50000&fire=FF1744&currStreakNum=24292F&sideNums=24292F&currStreakLabel=B71C1C&sideLabels=57606A&dates=6E7781&stroke=D0D7DE"
+      />
+      <img
+        src="https://streak-stats.demolab.com?user=JeriStack&background=0D1117&border=3A1520&border_radius=12&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
+        width="46%"
+        alt="JeriStack GitHub Contribution Streak"
+      />
+    </picture>
+    &nbsp;
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&radius=12&custom_title=Contribution%20Activities&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&radius=12&custom_title=Contribution%20Activities&bg_color=FFFFFF&color=24292F&line=D50000&point=8B0000&area_color=FF526B"
+      />
+      <img
+        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&radius=12&custom_title=Contribution%20Activities&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
+        width="51%"
+        alt="JeriStack GitHub Contribution Activity Graph"
+      />
+    </picture>
+  </p>
 
 </div>
 
