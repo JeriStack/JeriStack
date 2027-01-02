@@ -301,7 +301,7 @@
       />
       <img
         src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
-        width="51.2%"
+        width="49.4%"
         alt="JeriStack GitHub Statistics"
       />
     </picture>&nbsp;&nbsp;<picture>
@@ -315,7 +315,7 @@
       />
       <img
         src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
-        width="45.8%"
+        width="47.6%"
         alt="JeriStack Most Used Languages"
       />
     </picture>

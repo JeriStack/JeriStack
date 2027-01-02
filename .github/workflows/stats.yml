@@ -35,7 +35,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&include_all_commits=true&border_radius=12&border_color=3A1520&bg_color=0D1117&title_color=FF1744&icon_color=FF526B&text_color=E6EDF3&ring_color=FF1744
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&include_all_commits=true&hide_title=true&border_radius=12&border_color=3A1520&bg_color=0D1117&title_color=FF1744&icon_color=FF526B&text_color=E6EDF3&ring_color=FF1744
           path: dist/github-stats-dark.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -44,7 +44,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&include_all_commits=true&border_radius=12&border_color=E5E7EB&bg_color=FFFFFF&title_color=B71C1C&icon_color=D50000&text_color=24292F&ring_color=D50000
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&include_all_commits=true&hide_title=true&border_radius=12&border_color=E5E7EB&bg_color=FFFFFF&title_color=B71C1C&icon_color=D50000&text_color=24292F&ring_color=D50000
           path: dist/github-stats-light.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -53,7 +53,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide=dockerfile,shell&border_radius=12&border_color=3A1520&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3
+          options: username=${{ github.repository_owner }}&layout=compact&hide=dockerfile,shell&hide_title=true&border_radius=12&border_color=3A1520&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3
           path: dist/top-langs-dark.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -62,7 +62,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide=dockerfile,shell&border_radius=12&border_color=E5E7EB&bg_color=FFFFFF&title_color=B71C1C&text_color=24292F
+          options: username=${{ github.repository_owner }}&layout=compact&hide=dockerfile,shell&hide_title=true&border_radius=12&border_color=E5E7EB&bg_color=FFFFFF&title_color=B71C1C&text_color=24292F
           path: dist/top-langs-light.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
