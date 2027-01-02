@@ -301,12 +301,10 @@
       />
       <img
         src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/github-stats-dark.svg"
-        height="160"
+        width="51.2%"
         alt="JeriStack GitHub Statistics"
       />
-    </picture>
-    &nbsp;
-    <picture>
+    </picture>&nbsp;&nbsp;<picture>
       <source
         media="(prefers-color-scheme: dark)"
         srcset="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
@@ -317,7 +315,7 @@
       />
       <img
         src="https://raw.githubusercontent.com/JeriStack/JeriStack/stats-output/top-langs-dark.svg"
-        height="160"
+        width="45.8%"
         alt="JeriStack Most Used Languages"
       />
     </picture>
@@ -335,23 +333,21 @@
       />
       <img
         src="https://streak-stats.demolab.com?user=JeriStack&background=0D1117&border=3A1520&border_radius=12&ring=FF1744&fire=FF526B&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=FF526B&sideLabels=C9D1D9&dates=8B949E&stroke=21262D"
-        height="140"
+        width="45.6%"
         alt="JeriStack GitHub Contribution Streak"
       />
-    </picture>
-    &nbsp;
-    <picture>
+    </picture>&nbsp;&nbsp;<picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&radius=12&custom_title=Contribution%20Activities&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=false&border_color=3A1520&area=true&radius=12&custom_title=Contribution%20Activities&title_color=FF1744&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
       />
       <source
         media="(prefers-color-scheme: light)"
-        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&radius=12&custom_title=Contribution%20Activities&bg_color=FFFFFF&color=24292F&line=D50000&point=8B0000&area_color=FF526B"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=false&border_color=E5E7EB&area=true&radius=12&custom_title=Contribution%20Activities&title_color=B71C1C&bg_color=FFFFFF&color=24292F&line=D50000&point=8B0000&area_color=FF526B"
       />
       <img
-        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=true&area=true&radius=12&custom_title=Contribution%20Activities&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
-        height="140"
+        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JeriStack&hide_border=false&border_color=3A1520&area=true&radius=12&custom_title=Contribution%20Activities&title_color=FF1744&bg_color=0D1117&color=E6EDF3&line=FF1744&point=FF526B&area_color=8B0000"
+        width="51.4%"
         alt="JeriStack GitHub Contribution Activity Graph"
       />
     </picture>
