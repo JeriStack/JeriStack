@@ -2,29 +2,23 @@
 <!-- ================= HEADER ================= -->
 
 <div align="center">
-
-  <img
-    src="./assets/header-banner.svg"
-    width="100%"
-    alt="Hi! I am Jeril - Robot Style Profile Header"
-  />
-
-  <br>
-
-  <img
-    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&pause=1500&color=FF526B&center=true&vCenter=true&width=900&height=40&duration=4000&repeat=true&lines=Engineering+modern+applications.+Building+scalable+solutions.+Creating+impact."
-    alt="Engineering modern applications. Building scalable solutions. Creating impact."
-  />
-
-  <br><br>
-
-  [![Website](https://img.shields.io/badge/Website-Visit-0EA5E9?style=flat&logo=googlechrome&logoColor=white)](https://www.portfolio-jeril.tech/)
-  [![GitHub](https://img.shields.io/badge/GitHub-JeriStack-181717?style=flat&logo=github)](https://github.com/JeriStack)
-  [![Gmail](https://img.shields.io/badge/Gmail-jerilpalin%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jerilpalin@gmail.com)
-  [![Facebook](https://img.shields.io/badge/Facebook-Jeril%20Mark%20Estenzo-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/jerilmark.estenzo.3)
-  [![Instagram](https://img.shields.io/badge/Instagram-%40jrl.estenzo-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/jrl.estenzo?fqnt=MWl6MHlweGVjZnVxdA==)
-  ![Profile Views](https://komarev.com/ghpvc/?username=JeriStack&label=Profile%20Views&color=FF1744&style=flat)
-
+  <p>
+    <img src="./assets/header-banner.svg" width="100%" alt="Hi! I am Jeril - Robot Style Profile Header" />
+  </p>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=FF526B&center=true&vCenter=true&width=640&height=28&repeat=true&lines=Engineering+modern+applications.;Building+scalable+solutions.;Creating+meaningful+impact." alt="Engineering modern applications. Building scalable solutions. Creating meaningful impact." />
+    <br />
+    <strong>BSIT Student</strong> &nbsp;•&nbsp; <strong>Full-Stack &amp; Mobile Developer</strong> &nbsp;•&nbsp; <strong>Open to Collaborations</strong>
+  </p>
+  <p>
+    <a href="https://www.portfolio-jeril.tech/"><img src="https://img.shields.io/badge/Portfolio-portfolio--jeril.tech-0EA5E9?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio: portfolio-jeril.tech" /></a>
+    <a href="https://github.com/JeriStack"><img src="https://img.shields.io/badge/GitHub-JeriStack-181717?style=flat&logo=github" alt="GitHub: JeriStack" /></a>
+    <a href="mailto:jerilpalin@gmail.com"><img src="https://img.shields.io/badge/Gmail-jerilpalin%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail: jerilpalin@gmail.com" /></a>
+    <br />
+    <a href="https://www.facebook.com/jerilmark.estenzo.3"><img src="https://img.shields.io/badge/Facebook-Jeril%20Mark%20Estenzo-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook: Jeril Mark Estenzo" /></a>
+    <a href="https://www.instagram.com/jrl.estenzo?fqnt=MWl6MHlweGVjZnVxdA=="><img src="https://img.shields.io/badge/Instagram-%40jrl.estenzo-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram: @jrl.estenzo" /></a>
+    <img src="https://komarev.com/ghpvc/?username=JeriStack&label=Profile%20Views&color=FF1744&style=flat" alt="Profile Views" />
+  </p>
 </div>
 
 ---
